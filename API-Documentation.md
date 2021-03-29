@@ -10,12 +10,14 @@ An authorized user can access and create messages as well as replies.
 
 ## Calendar
 An authorized user can access, edit and create entries.
+
     * GET    /api/groups/:groupId/calendar
     * POST   /api/groups/:groupId/calendar
     * PUT    /api/groups/:groupId/calendar/:id
 
 ## To-Do
 An authorized user can access and create to-do groups and items as well as complete tasks and delete them.
+
     * GET    /api/groups/:groupId/todo
     * POST   /api/groups/:groupId/todo
     * POST   /api/groups/:groupId/todo/:todoGroupId
