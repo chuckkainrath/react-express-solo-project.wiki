@@ -25,3 +25,9 @@ An authorized user can access and create to-do groups and items as well as compl
     * PUT    /api/groups/:groupId/todo/:todoGroupId/:taskId
     * DELETE /api/groups/:groupId/todo/:todoGroupId
     * DELETE /api/groups/:groupId/todo/:todoGroupId/:taskId
+
+## Group Create
+An authorized user can create a new group
+
+    * POST   /api/groups/
+    * GET    /api/groups/:groupId
